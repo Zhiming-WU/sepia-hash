@@ -1,0 +1,25 @@
+[package]
+name = "sepia-hash"
+version = "0.1.4"
+edition = "2024"
+repository = "https://github.com/Zhiming-WU/sepia-hash.git"
+license = "LGPL-2.1"
+license-file = "LICENSE"
+readme = "README.md"
+description = "Hash algorithms for a minimal Ceph compatible backend in Rust (WIP)"
+documentation = "https://docs.rs/sepia-hash"
+
+[dependencies]
+
+[dev-dependencies]
+rand = "0.10.1"
+
+[profile.dev]
+overflow-checks = false
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
