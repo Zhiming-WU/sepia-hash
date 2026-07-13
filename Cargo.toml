@@ -1,6 +1,6 @@
 [package]
 name = "sepia-hash"
-version = "0.1.4"
+version = "0.1.5"
 edition = "2024"
 repository = "https://github.com/Zhiming-WU/sepia-hash.git"
 license = "LGPL-2.1"
@@ -18,7 +18,7 @@ rand = "0.10.1"
 overflow-checks = false
 
 [profile.release]
-opt-level = "z"
+opt-level = 3
 lto = true
 codegen-units = 1
 panic = "abort"
